@@ -1,5 +1,11 @@
 # Changelog
 
+## 59.0.3
+
+### Patch Changes
+
+- Mock the views that `expo-clipboard` reads from its package object (`expo.packages['expo-clipboard']`). ([#55758](https://github.com/expo/expo/pull/55758) by [@tsapeta](https://github.com/tsapeta))
+
 ## 59.0.2
 
 ### Patch Changes
